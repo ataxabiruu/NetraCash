@@ -1,6 +1,5 @@
 # NetraCash
-
-Aplikasi berbasis Computer Vision untuk membantu penyandang tunanetra mengenali nominal uang kertas Rupiah.
+NetraCash adalah aplikasi berbasis Computer Vision yang membantu penyandang tunanetra mengenali nominal uang kertas Rupiah secara mandiri. Pengguna cukup mengarahkan uang ke kamera, lalu sistem melakukan pra-pemrosesan citra (deteksi kontur, perspective transform, dan normalisasi pencahayaan) dan mengklasifikasikan nominalnya menggunakan model deep learning ringan. Hasilnya diucapkan melalui text-to-speech berbahasa Indonesia. Aplikasi juga memiliki mode hitung total untuk beberapa lembar sekaligus dan panduan suara untuk membantu pengguna mengatur posisi uang serta pencahayaan.
 
 ## Fitur
 - Deteksi nominal Rp1.000 sampai Rp100.000 dengan YOLO11n
@@ -28,13 +27,11 @@ Angka ini diukur pada foto dari dataset yang sama. Hasil di kamera HP dicatat di
 Butuh Python dan koneksi internet (untuk suara).
 
 ```bash
-git clone https://github.com/USERNAME/NetraCash.git
+git clone https://github.com/ataxabiruu/NetraCash.git
 cd NetraCash
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-Buka alamat yang muncul di terminal (biasanya http://localhost:8501).
 
 ## Struktur
 ```
@@ -50,7 +47,8 @@ pengujian/         catatan pengujian
 - Pengguna masih harus menekan tombol kamera.
 
 ## Progres proyek
-[Folder Google Drive](TEMPEL_LINK_DRIVE_DI_SINI)
+[Folder Google Drive](https://drive.google.com/drive/folders/1gzGVr-lFJvFII5_3HEPFpW1TlYEmYqr4)
 
-## Tim
-- Nama (NIM)
+## Tim 
+Sindi Seftiani
+Destya Na'ilah Nabil
